@@ -11,3 +11,4 @@ Foram realizadas as seguintes etapas:
 - Execução das queries solicitadas para calcular o **total de gastos dos clientes** e criação de views para análise.  
 
 Os resultados das queries foram exportados como CSV e estão incluídos neste repositório para envio à EBAC.  
+https://colab.research.google.com/drive/1LS258FpX9m0Rs2kuDNjuSqgxKSIswVVe?usp=sharing
